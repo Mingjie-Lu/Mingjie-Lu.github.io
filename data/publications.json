@@ -1,0 +1,91 @@
+[
+  {
+    "doi": "10.1016/j.neurom.2026.08.010",
+    "year": 2026,
+    "journal": "Neuromodulation: Technology at the Neural Interface",
+    "title": "Single-cell and Spatial Omics Reveal Spinal Cord Injury Microenvironmental Heterogeneity Relevant to Neural Interfaces and Spinal Neuromodulation",
+    "authors": [
+      "Mingjie Lu",
+      "Jiawei Di",
+      "Mingzhu Deng",
+      "Zijun Tang",
+      "Jiale He",
+      "Zengbo Lu",
+      "Bin Liu"
+    ],
+    "first": true,
+    "art": "omics",
+    "desc": [
+      "Spinal cord injury · Single-cell and spatial omics",
+      "脊髓损伤 · 单细胞与空间组学",
+      "脊髄損傷・単一細胞／空間オミクス"
+    ]
+  },
+  {
+    "doi": "10.1016/j.acra.2024.04.003",
+    "year": 2024,
+    "journal": "Academic Radiology",
+    "title": "The Diagnostic Accuracy Between Radiomics Model and Non-radiomics Model for Preoperative of Microvascular Invasion of Solitary Hepatocellular Carcinoma: A Systematic Review and Meta-analysis",
+    "authors": [
+      "Junjiu Gou",
+      "Jingqi Li",
+      "Yingfeng Li",
+      "Mingjie Lu",
+      "Chen Wang",
+      "Yi Zhuo",
+      "Xue Dong"
+    ],
+    "first": false,
+    "art": "imaging",
+    "desc": [
+      "Radiomics · Microvascular invasion",
+      "影像组学 · 微血管侵犯",
+      "ラジオミクス・微小血管侵襲"
+    ]
+  },
+  {
+    "doi": "10.1016/j.neulet.2024.137934",
+    "year": 2024,
+    "journal": "Neuroscience Letters",
+    "title": "Resveratrol by elevating the SIRT1 BDNF, GDNF and PSD95 levels reduce heroin addiction related behaviors",
+    "authors": [
+      "Meijun Liu",
+      "Chunlu Li",
+      "Rongrong Li",
+      "Dan Yin",
+      "Yan Hong",
+      "Mingjie Lu",
+      "Baijuan Xia",
+      "Yixin Li"
+    ],
+    "first": false,
+    "art": "neural",
+    "desc": [
+      "Neuroscience · Neurobiology",
+      "神经科学 · 神经生物学",
+      "神経科学・神経生物学"
+    ]
+  },
+  {
+    "doi": "10.1007/s00261-024-04356-y",
+    "year": 2024,
+    "journal": "Abdominal Radiology",
+    "title": "Preoperative prediction power of radiomics and non-radiomics methods based on MRI for early recurrence in hepatocellular carcinoma: a systemic review and meta-analysis",
+    "authors": [
+      "Mingjie Lu",
+      "Chen Wang",
+      "Yi Zhuo",
+      "Junjiu Gou",
+      "Yingfeng Li",
+      "Jingqi Li",
+      "Xue Dong"
+    ],
+    "first": true,
+    "art": "imaging",
+    "desc": [
+      "MRI · Radiomics · Early recurrence",
+      "MRI · 影像组学 · 早期复发",
+      "MRI・ラジオミクス・早期再発"
+    ]
+  }
+]
